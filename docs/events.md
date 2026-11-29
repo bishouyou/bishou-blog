@@ -6,12 +6,10 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-11-28 16:42 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-11-29 16:22 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
-| [CyberNSK2027-Qualifier](https://ctftime.org/event/3489/) | 2026-11-28 17:00 | 2026-11-29 05:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3489/) |
-| [Black Hat India 2026 Official CTF](https://ctftime.org/event/3510/) | 2026-11-28 22:00 | 2026-11-29 22:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3510/) |
 | [BlackHat MEA CTF Final 2026](https://ctftime.org/event/3386/) | 2026-12-01 23:14 | 2026-12-03 23:14 | Jeopardy | [CTFtime](https://ctftime.org/event/3386/) |
 | [2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://ctftime.org/event/3509/) | 2026-12-03 12:00 | 2026-12-06 12:00 | Hack quest | [CTFtime](https://ctftime.org/event/3509/) |
 | [TUCTF 2026](https://ctftime.org/event/3518/) | 2026-12-04 18:00 | 2026-12-07 02:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3518/) |
