@@ -6,7 +6,7 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-02 01:05 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-03 06:27 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
@@ -14,10 +14,12 @@ hide:
 | [TUCTF 2026](https://ctftime.org/event/3518/) | 2026-12-04 18:00 | 2026-12-07 02:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3518/) |
 | [x3CTF 2026](https://ctftime.org/event/3450/) | 2026-12-05 02:00 | 2026-12-07 02:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3450/) |
 | [bi0sCTF 2026](https://ctftime.org/event/3480/) | 2026-12-05 13:00 | 2026-12-07 01:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3480/) |
+| [Human vs Machine 01](https://ctftime.org/event/3519/) | 2026-12-06 02:00 | 2026-12-07 14:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3519/) |
 | [niteCTF 2026](https://ctftime.org/event/3367/) | 2026-12-11 20:00 | 2026-12-13 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3367/) |
 | [Leo's 20th Birthday Bash](https://ctftime.org/event/3498/) | 2026-12-12 09:00 | 2026-12-13 09:00 | Hack quest | [CTFtime](https://ctftime.org/event/3498/) |
 | [OTERIA Cyber Cup #4](https://ctftime.org/event/3505/) | 2026-12-12 17:00 | 2026-12-13 01:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3505/) |
 | [BSides Algiers 2026](https://ctftime.org/event/3475/) | 2026-12-18 03:00 | 2026-12-19 15:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3475/) |
+| [Securinets CTF Finals 2026](https://ctftime.org/event/3520/) | 2026-12-19 16:00 | 2026-12-21 03:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3520/) |
 | [Cyber Ninja CTF 2026 - BLACKOUT](https://ctftime.org/event/3490/) | 2026-12-19 17:00 | 2026-12-20 17:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3490/) |
 | [BackdoorCTF 2026](https://ctftime.org/event/3472/) | 2026-12-19 20:00 | 2026-12-20 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3472/) |
 | [idktheCTF 2026](https://ctftime.org/event/3429/) | 2026-12-26 09:00 | 2026-12-28 12:59 | Jeopardy | [CTFtime](https://ctftime.org/event/3429/) |
