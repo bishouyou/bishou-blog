@@ -6,13 +6,10 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-04 09:48 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-05 16:51 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
-| [TUCTF 2026](https://ctftime.org/event/3518/) | 2026-12-04 18:00 | 2026-12-07 02:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3518/) |
-| [x3CTF 2026](https://ctftime.org/event/3450/) | 2026-12-05 02:00 | 2026-12-07 02:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3450/) |
-| [bi0sCTF 2026](https://ctftime.org/event/3480/) | 2026-12-05 13:00 | 2026-12-07 01:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3480/) |
 | [Human vs Machine 01](https://ctftime.org/event/3519/) | 2026-12-06 02:00 | 2026-12-07 14:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3519/) |
 | [niteCTF 2026](https://ctftime.org/event/3367/) | 2026-12-11 20:00 | 2026-12-13 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3367/) |
 | [Leo's 20th Birthday Bash](https://ctftime.org/event/3498/) | 2026-12-12 09:00 | 2026-12-13 09:00 | Hack quest | [CTFtime](https://ctftime.org/event/3498/) |
@@ -29,6 +26,7 @@ hide:
 | [GaianSpace Perihelion CTF 2027](https://ctftime.org/event/3492/) | 2027-01-03 02:00 | 2027-01-04 02:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3492/) |
 | [UofTCTF 2027](https://ctftime.org/event/3508/) | 2027-01-09 08:00 | 2027-01-11 08:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3508/) |
 | [2027 Embedded Capture the Flag](https://ctftime.org/event/3527/) | 2027-01-21 01:00 | 2027-04-15 00:00 | Attack-Defense | [CTFtime](https://ctftime.org/event/3527/) |
+| [Rawstrix CTF 2027](https://ctftime.org/event/3530/) | 2027-01-26 12:30 | 2027-01-27 12:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3530/) |
 | [LA CTF 2027](https://ctftime.org/event/3515/) | 2027-02-20 10:00 | 2027-02-22 10:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3515/) |
 | [JerseyCTF VII](https://ctftime.org/event/3458/) | 2027-03-14 01:00 | 2027-03-15 00:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3458/) |
 | [Undutmaning 2027](https://ctftime.org/event/3481/) | 2027-03-20 19:00 | 2027-03-21 03:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3481/) |
