@@ -6,11 +6,10 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-10 23:07 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-12 00:08 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
-| [niteCTF 2026](https://ctftime.org/event/3367/) | 2026-12-11 20:00 | 2026-12-13 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3367/) |
 | [Leo's 20th Birthday Bash](https://ctftime.org/event/3498/) | 2026-12-12 09:00 | 2026-12-13 09:00 | Hack quest | [CTFtime](https://ctftime.org/event/3498/) |
 | [L3m0n CTF 2026 (Finals)](https://ctftime.org/event/3532/) | 2026-12-12 12:30 | 2026-12-13 12:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3532/) |
 | [OTERIA Cyber Cup #4](https://ctftime.org/event/3505/) | 2026-12-12 17:00 | 2026-12-13 01:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3505/) |
