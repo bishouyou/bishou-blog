@@ -6,7 +6,7 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-16 04:03 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-16 20:07 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ hide:
 | [Securinets CTF Finals 2026](https://ctftime.org/event/3520/) | 2026-12-19 16:00 | 2026-12-21 03:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3520/) |
 | [Cyber Ninja CTF 2026 - BLACKOUT](https://ctftime.org/event/3490/) | 2026-12-19 17:00 | 2026-12-20 17:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3490/) |
 | [BackdoorCTF 2026](https://ctftime.org/event/3472/) | 2026-12-19 20:00 | 2026-12-20 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3472/) |
-| [Synchrony Infosec University Hackathon 2026](https://ctftime.org/event/3537/) | 2026-12-20 08:00 | 2027-01-03 08:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3537/) |
+| [Sherlock'd CTF 2026 Qualifiers](https://ctftime.org/event/3543/) | 2026-12-20 12:30 | 2026-12-21 00:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3543/) |
 | [idktheCTF 2026](https://ctftime.org/event/3429/) | 2026-12-26 09:00 | 2026-12-28 12:59 | Jeopardy | [CTFtime](https://ctftime.org/event/3429/) |
 | [ASIS CTF Finals 2026](https://ctftime.org/event/3062/) | 2026-12-27 22:00 | 2026-12-28 22:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3062/) |
 | [pothloe CTF 2026](https://ctftime.org/event/3516/) | 2026-12-28 04:00 | 2026-12-30 04:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3516/) |
@@ -24,7 +24,9 @@ hide:
 | [BearcatCTF 2027](https://ctftime.org/event/3542/) | 2027-01-07 01:00 | 2027-01-08 01:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3542/) |
 | [UofTCTF 2027](https://ctftime.org/event/3508/) | 2027-01-09 08:00 | 2027-01-11 08:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3508/) |
 | [JordanSec CTF 2027](https://ctftime.org/event/3514/) | 2027-01-15 20:00 | 2027-01-16 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3514/) |
+| [Entropy CTF](https://ctftime.org/event/3544/) | 2027-01-16 20:00 | 2027-01-17 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3544/) |
 | [2027 Embedded Capture the Flag](https://ctftime.org/event/3527/) | 2027-01-21 01:00 | 2027-04-15 00:00 | Attack-Defense | [CTFtime](https://ctftime.org/event/3527/) |
+| [QUESTCON CTF 2027](https://ctftime.org/event/3545/) | 2027-01-23 12:30 | 2027-01-24 12:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3545/) |
 | [SecurITy Challenge - VianuCTF 2026 Finals](https://ctftime.org/event/3525/) | 2027-01-23 17:00 | 2027-01-23 17:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3525/) |
 | [Rawstrix CTF 2027](https://ctftime.org/event/3530/) | 2027-01-26 12:30 | 2027-01-27 12:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3530/) |
 | [BITSCTF 2027](https://ctftime.org/event/3533/) | 2027-02-05 14:30 | 2027-02-07 14:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3533/) |
