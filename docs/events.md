@@ -6,11 +6,10 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-17 14:55 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-18 14:18 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
-| [BSides Algiers 2026](https://ctftime.org/event/3475/) | 2026-12-18 03:00 | 2026-12-19 15:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3475/) |
 | [Root the Night: OffSec Dubai Chapter CTF 2026](https://ctftime.org/event/3523/) | 2026-12-18 22:00 | 2026-12-19 00:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3523/) |
 | [Securinets CTF Finals 2026](https://ctftime.org/event/3520/) | 2026-12-19 16:00 | 2026-12-21 03:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3520/) |
 | [Cyber Ninja CTF 2026 - BLACKOUT](https://ctftime.org/event/3490/) | 2026-12-19 17:00 | 2026-12-20 17:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3490/) |
