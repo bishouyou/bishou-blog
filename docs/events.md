@@ -6,15 +6,15 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-18 14:18 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-19 13:57 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
-| [Root the Night: OffSec Dubai Chapter CTF 2026](https://ctftime.org/event/3523/) | 2026-12-18 22:00 | 2026-12-19 00:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3523/) |
 | [Securinets CTF Finals 2026](https://ctftime.org/event/3520/) | 2026-12-19 16:00 | 2026-12-21 03:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3520/) |
 | [Cyber Ninja CTF 2026 - BLACKOUT](https://ctftime.org/event/3490/) | 2026-12-19 17:00 | 2026-12-20 17:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3490/) |
 | [BackdoorCTF 2026](https://ctftime.org/event/3472/) | 2026-12-19 20:00 | 2026-12-20 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3472/) |
 | [Sherlock'd CTF 2026 Qualifiers](https://ctftime.org/event/3543/) | 2026-12-20 12:30 | 2026-12-21 00:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3543/) |
+| [Operacion Carbon 2026](https://ctftime.org/event/3540/) | 2026-12-25 16:00 | 2026-12-28 06:59 | Jeopardy | [CTFtime](https://ctftime.org/event/3540/) |
 | [idktheCTF 2026](https://ctftime.org/event/3429/) | 2026-12-26 09:00 | 2026-12-28 12:59 | Jeopardy | [CTFtime](https://ctftime.org/event/3429/) |
 | [ASIS CTF Finals 2026](https://ctftime.org/event/3062/) | 2026-12-27 22:00 | 2026-12-28 22:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3062/) |
 | [pothloe CTF 2026](https://ctftime.org/event/3516/) | 2026-12-28 04:00 | 2026-12-30 04:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3516/) |
@@ -34,3 +34,5 @@ hide:
 | [EHAX CTF 2027](https://ctftime.org/event/3522/) | 2027-02-27 14:30 | 2027-03-01 02:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3522/) |
 | [JerseyCTF VII](https://ctftime.org/event/3458/) | 2027-03-14 01:00 | 2027-03-15 00:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3458/) |
 | [Undutmaning 2027](https://ctftime.org/event/3481/) | 2027-03-20 19:00 | 2027-03-21 03:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3481/) |
+| [OmniCTF 2027 Quals](https://ctftime.org/event/3534/) | 2027-07-02 23:00 | 2027-07-04 23:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3534/) |
+| [OmniCTF 2027 Finals](https://ctftime.org/event/3535/) | 2027-08-21 14:00 | 2027-08-21 23:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3535/) |
