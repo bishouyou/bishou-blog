@@ -6,14 +6,13 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-20 13:56 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-21 14:57 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
 | [Operacion Carbon 2026](https://ctftime.org/event/3540/) | 2026-12-25 16:00 | 2026-12-28 06:59 | Jeopardy | [CTFtime](https://ctftime.org/event/3540/) |
 | [idktheCTF 2026](https://ctftime.org/event/3429/) | 2026-12-26 09:00 | 2026-12-28 12:59 | Jeopardy | [CTFtime](https://ctftime.org/event/3429/) |
 | [BYPASS CTF 2026–27 Qualifiers](https://ctftime.org/event/3548/) | 2026-12-26 13:00 | 2026-12-28 01:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3548/) |
-| [ASIS CTF Finals 2026](https://ctftime.org/event/3062/) | 2026-12-27 22:00 | 2026-12-28 22:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3062/) |
 | [pothloe CTF 2026](https://ctftime.org/event/3516/) | 2026-12-28 04:00 | 2026-12-30 04:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3516/) |
 | [AutoReply CTF 2026](https://ctftime.org/event/3547/) | 2026-12-28 17:00 | 2026-12-29 17:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3547/) |
 | [THE FINAL EXPLOIT CTF 2026- QUALIFIERS](https://ctftime.org/event/3511/) | 2026-12-29 20:00 | 2026-12-31 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3511/) |
