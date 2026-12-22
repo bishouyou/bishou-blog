@@ -6,7 +6,7 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-21 14:57 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-22 15:21 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
