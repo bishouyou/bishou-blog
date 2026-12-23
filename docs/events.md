@@ -6,7 +6,7 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-22 15:21 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-23 14:55 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
@@ -29,8 +29,10 @@ hide:
 | [Rawstrix CTF 2027](https://ctftime.org/event/3530/) | 2027-01-26 12:30 | 2027-01-27 12:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3530/) |
 | [HackDay 2027 - Qualifications](https://ctftime.org/event/3538/) | 2027-01-30 03:00 | 2027-02-01 03:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3538/) |
 | [BITSCTF 2027](https://ctftime.org/event/3533/) | 2027-02-05 14:30 | 2027-02-07 14:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3533/) |
+| [B3alth Cyber Warfare 2027](https://ctftime.org/event/3560/) | 2027-02-06 03:00 | 2027-02-06 15:00 | Attack-Defense | [CTFtime](https://ctftime.org/event/3560/) |
 | [LA CTF 2027](https://ctftime.org/event/3515/) | 2027-02-20 10:00 | 2027-02-22 10:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3515/) |
 | [GCC CTF 2027](https://ctftime.org/event/3550/) | 2027-02-21 04:00 | 2027-02-21 14:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3550/) |
+| [FluffyOtterCTF](https://ctftime.org/event/3561/) | 2027-02-26 12:00 | 2027-03-01 00:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3561/) |
 | [NullOrigin CTF Qualifier 2027: Space Edition ](https://ctftime.org/event/3528/) | 2027-02-27 12:30 | 2027-02-28 00:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3528/) |
 | [EHAX CTF 2027](https://ctftime.org/event/3522/) | 2027-02-27 14:30 | 2027-03-01 02:30 | Jeopardy | [CTFtime](https://ctftime.org/event/3522/) |
 | [HackDay 2027 - Finale](https://ctftime.org/event/3539/) | 2027-03-13 03:00 | 2027-03-14 03:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3539/) |
