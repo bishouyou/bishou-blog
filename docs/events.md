@@ -6,7 +6,7 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-23 14:55 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-24 15:07 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,6 @@ hide:
 | [AutoReply CTF 2026](https://ctftime.org/event/3547/) | 2026-12-28 17:00 | 2026-12-29 17:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3547/) |
 | [THE FINAL EXPLOIT CTF 2026- QUALIFIERS](https://ctftime.org/event/3511/) | 2026-12-29 20:00 | 2026-12-31 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3511/) |
 | [GaianSpace Perihelion CTF 2027](https://ctftime.org/event/3492/) | 2027-01-03 02:00 | 2027-01-04 02:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3492/) |
-| [BearcatCTF 2027](https://ctftime.org/event/3542/) | 2027-01-07 01:00 | 2027-01-08 01:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3542/) |
 | [UofTCTF 2027](https://ctftime.org/event/3508/) | 2027-01-09 08:00 | 2027-01-11 08:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3508/) |
 | [New Year CTF 2027](https://ctftime.org/event/3549/) | 2027-01-09 17:00 | 2027-01-10 17:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3549/) |
 | [JordanSec CTF 2027](https://ctftime.org/event/3514/) | 2027-01-15 20:00 | 2027-01-16 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3514/) |
