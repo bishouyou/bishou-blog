@@ -6,11 +6,10 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-27 14:53 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-28 15:48 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
-| [pothloe CTF 2026](https://ctftime.org/event/3516/) | 2026-12-28 04:00 | 2026-12-30 04:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3516/) |
 | [AutoReply CTF 2026](https://ctftime.org/event/3547/) | 2026-12-28 17:00 | 2026-12-29 17:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3547/) |
 | [THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes](https://ctftime.org/event/3511/) | 2026-12-29 20:00 | 2026-12-31 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3511/) |
 | [RedRoom](https://ctftime.org/event/3564/) | 2026-12-30 21:00 | 2026-12-31 21:00 | Attack-Defense | [CTFtime](https://ctftime.org/event/3564/) |
@@ -40,3 +39,4 @@ hide:
 | [Undutmaning 2027](https://ctftime.org/event/3481/) | 2027-03-20 19:00 | 2027-03-21 03:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3481/) |
 | [VolgaCTF 2027 Qualifier](https://ctftime.org/event/3565/) | 2027-03-27 21:00 | 2027-03-28 21:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3565/) |
 | [OmniCTF 2027 Quals](https://ctftime.org/event/3534/) | 2027-07-02 23:00 | 2027-07-04 23:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3534/) |
+| [OmniCTF 2027 Finals](https://ctftime.org/event/3535/) | 2027-08-21 14:00 | 2027-08-21 23:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3535/) |
