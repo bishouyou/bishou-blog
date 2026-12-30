@@ -6,11 +6,10 @@ hide:
 
 # CTF 赛事日程
 
-> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-29 15:55 UTC+8
+> 自动同步自 [CTFtime](https://ctftime.org) · 最近更新 2026-12-30 15:41 UTC+8
 
 | 比赛 | 开始 | 结束 | 形式 | 详情 |
 | --- | --- | --- | --- | --- |
-| [THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes](https://ctftime.org/event/3511/) | 2026-12-29 20:00 | 2026-12-31 20:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3511/) |
 | [RedRoom](https://ctftime.org/event/3564/) | 2026-12-30 21:00 | 2026-12-31 21:00 | Attack-Defense | [CTFtime](https://ctftime.org/event/3564/) |
 | [GaianSpace Perihelion CTF 2027](https://ctftime.org/event/3492/) | 2027-01-03 02:00 | 2027-01-04 02:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3492/) |
 | [UofTCTF 2027](https://ctftime.org/event/3508/) | 2027-01-09 08:00 | 2027-01-11 08:00 | Jeopardy | [CTFtime](https://ctftime.org/event/3508/) |
